@@ -1,5 +1,6 @@
 #!/usr/bin/env python
 
+import utils.session
 import path_util        # noqa: F401
 import asyncio
 import errno
