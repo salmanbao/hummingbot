@@ -56,8 +56,9 @@ debug.log
 *.whl
 
 # VSCode
-.vscode/
 .history/
 
 # Documentation build dir
 /documentation/site/
+config.bat
+node_modules
